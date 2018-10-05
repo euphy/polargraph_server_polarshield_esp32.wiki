@@ -23,8 +23,8 @@ Using Arduino IDE to build firmware
 
 You can also use the Arduino IDE if you'd prefer, but you'll have to install your libraries yourself, and change the name of a folder.
 
-*  Follow these instructions: https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md
-*  Some libraries are not packaged in this project, and must be downloaded. Install the libraries you find listed in the ```lib_deps``` section of the project file (https://github.com/euphy/polargraph_server_polarshield_esp32/blob/master/platformio.ini#L21-L26).
-*  Some libraries are packaged in this project. Move the [folders you find in ```<root>/lib```](https://github.com/euphy/polargraph_server_polarshield_esp32/tree/master/lib) into your Arduino libraries folder.
+*  Add the ESP32 to the Arduino IDE by following these instructions: https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md
+*  Some necessary libraries are not packaged in this project, and must be downloaded. Install the libraries you find listed in the ```lib_deps``` section of the project file (https://github.com/euphy/polargraph_server_polarshield_esp32/blob/master/platformio.ini#L21-L26).
+*  Some necessary libraries are packaged in this project. Move the [folders you find in ```<root>/lib```](https://github.com/euphy/polargraph_server_polarshield_esp32/tree/master/lib) into your Arduino libraries folder.
 *  Download or clone this project (https://github.com/euphy/polargraph_server_polarshield_esp32/archive/master.zip)
 *  Unpack it into a folder, but then copy the ```src``` folder in the project into your Arduino sketchbook folder, and change it's name to match the name of the project: ```polargraph_server_polarshield_esp32```
